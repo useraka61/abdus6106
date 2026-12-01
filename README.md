@@ -6,3 +6,5 @@ Perakende ve restoran yazılımlarında IT destek veriyorum. SQL Server, POS ent
 
 - **Barsoft SQL Assistant** — SQL Server güncelleme betiklerini karşılaştırıp tablo, kolon ve prosedür değişikliklerini raporlayan bir araç.
 - **RemmyModa** — Ürün, stok, sepet ve sipariş yönetimi için React, ASP.NET Core ve SQL Server ile geliştirdiğim e-ticaret projesi.
+
+- **[Kuntay Ticaret](https://kuntayticaret.com/)** — Kuntay Ticaret için geliştirdiğim ve yayına aldığım web sitesi.
