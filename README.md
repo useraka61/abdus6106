@@ -1,4 +1,4 @@
-# Merhaba, ben Abdurrahim (Abduş) 👋
+# Merhaba, ben Abdurrahim (AKA) 👋
 
 Perakende ve restoran yazılımlarında IT destek veriyorum. SQL Server, POS entegrasyonları ve şube–kasa bağlantı sorunlarıyla ilgileniyorum. C# / .NET ve React ile uygulama geliştiriyorum.
 
